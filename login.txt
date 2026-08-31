@@ -1,1 +1,1 @@
-Login feature - production version
+Login feature - authentication service - production version
