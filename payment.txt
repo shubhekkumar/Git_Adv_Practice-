@@ -1,3 +1,2 @@
 Payment feature v1
 Payment API
-Payment validation
