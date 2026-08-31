@@ -1,1 +1,1 @@
-Login feature development
+Login feature development - authentication module
